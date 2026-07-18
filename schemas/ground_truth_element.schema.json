@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GroundTruthElement",
+  "type": "object",
+  "required": [
+    "element_id",
+    "element_type",
+    "version",
+    "lifecycle_state",
+    "owner"
+  ]
+}

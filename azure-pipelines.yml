@@ -1,0 +1,42 @@
+trigger:
+  branches:
+    include:
+      - main
+      - develop
+
+pr:
+  branches:
+    include:
+      - main
+      - develop
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- task: UsePythonVersion@0
+  inputs:
+    versionSpec: "3.11"
+
+- script: |
+    python -m pip install --upgrade pip
+    pip install -e ".[dev]"
+  displayName: Install dependencies
+
+- script: |
+    ruff check .
+    mypy shared/python projects
+  displayName: Static analysis
+
+- script: |
+    pytest --cov=projects --cov-report=xml
+  displayName: Run tests
+
+- script: |
+    python build/build_all.py
+  displayName: Build all projects
+
+- task: PublishPipelineArtifact@1
+  inputs:
+    targetPath: releases
+    artifact: ground-truth-build

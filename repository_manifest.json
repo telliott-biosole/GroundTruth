@@ -1,0 +1,13 @@
+{
+  "repository": "Ground Truth Engineering Monorepo",
+  "version": "0.1.0",
+  "status": "Production Scaffold",
+  "projects": [
+    "GTES",
+    "GTBS",
+    "GTSDK",
+    "GTCP",
+    "Bio_Sole"
+  ],
+  "constitutional_source": "Ground Truth Constitutional Baseline 1.0.1 RC1"
+}

@@ -1,0 +1,6 @@
+project_id,name,status,owner
+GTES,Ground Truth Engineering System,Bootstrap,GTAO
+GTBS,Ground Truth Build System,Bootstrap,GTAO
+GTSDK,Ground Truth SDK,Bootstrap,GTAO
+GTCP,Ground Truth Conformance Platform,Bootstrap,GTAO
+BIOSOLE,Bio_Sole Reference Implementation,Bootstrap,Bio_Sole International Group
